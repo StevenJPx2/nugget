@@ -1,3 +1,9 @@
 {
-  "description": "Nuxt animation library with sane defaults, and composable functions to use."
+  "description": "Nuxt animation library with sane defaults, and composable functions to use.",
+  "deploy": {
+    "domain": "nugget.stevenjohn.co",
+    "build": "bun run docs:build",
+    "assets": "packages/nuxt/src/.vitepress/dist",
+    "link": "Site"
+  }
 }
